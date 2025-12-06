@@ -1,0 +1,13 @@
+# Example render service config for Express backend
+services:
+  - type: web
+    name: express-backend
+    env: node
+    plan: free
+    buildCommand: "npm install"
+    startCommand: "npm run start"
+    envVars:
+      - key: MONGO_URI
+      - key: JWT_SECRET
+      - key: PORT
+      - key: FRONTEND_URL
